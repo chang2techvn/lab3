@@ -1,0 +1,14 @@
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/bin/Debug/net9.0/lab3
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/bin/Debug/net9.0/lab3.deps.json
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/bin/Debug/net9.0/lab3.runtimeconfig.json
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/bin/Debug/net9.0/lab3.dll
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/bin/Debug/net9.0/lab3.pdb
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.AssemblyInfoInputs.cache
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.AssemblyInfo.cs
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.csproj.CoreCompileInputs.cache
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.dll
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/refint/lab3.dll
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.pdb
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/lab3.genruntimeconfig.cache
+/Users/changthanh/Downloads/Applied Programming and Design Principles/lab3/obj/Debug/net9.0/ref/lab3.dll
